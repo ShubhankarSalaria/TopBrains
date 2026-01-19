@@ -1,0 +1,15 @@
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.AssemblyInfoInputs.cache
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.AssemblyInfo.cs
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.csproj.CoreCompileInputs.cache
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.sourcelink.json
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\bin\Debug\net10.0\multiplication_table.exe
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\bin\Debug\net10.0\multiplication_table.deps.json
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\bin\Debug\net10.0\multiplication_table.runtimeconfig.json
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\bin\Debug\net10.0\multiplication_table.dll
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\bin\Debug\net10.0\multiplication_table.pdb
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.dll
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\refint\multiplication_table.dll
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.pdb
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\multiplication_table.genruntimeconfig.cache
+c:\Users\shiva\OneDrive\Documents\TopBrains\multiplication_table\obj\Debug\net10.0\ref\multiplication_table.dll
